@@ -1,0 +1,7168 @@
+{
+ "schemaVersion": 2,
+ "week": "2026-W49",
+ "asOf": 1796065645,
+ "anchor": {
+  "blockNumber": "26529997",
+  "blockTimestamp": "1796064599",
+  "blockHash": "0x02724e88bb11b167455da4d38f7694cce20714c3c80ffa76a39e12dda0968ab0"
+ },
+ "appSha": "a57c1686f11dfea0eeb50508dacf1f0325259b4c",
+ "rpc": "env:alchemy.com",
+ "defaultSizeUsd": 100000,
+ "sizes": [
+  100000,
+  1000000,
+  10000000
+ ],
+ "counts": {
+  "ethStablePools": 1241,
+  "universeSingle": 482,
+  "universeLp": 165,
+  "afterFilters": 84,
+  "afterFiltersLp": 8,
+  "withBenchmark": 67,
+  "positive": 37,
+  "noBenchmark": 17,
+  "onApp": 4,
+  "alsoBehindRoute": 2,
+  "finalists": 50,
+  "verified": 24,
+  "stable": 31,
+  "ranked": 8,
+  "rankedLp": 0,
+  "unverified": 19,
+  "dropped": 0,
+  "new": 0,
+  "gateTrace": {
+   "filter: more than half the APY is rewards": 16,
+   "universe: an underlying is not a listed USD stable": 488,
+   "filter: category RWA not allowed": 6,
+   "filter: category Uncollateralized Lending not allowed": 3,
+   "universe: market row describes collateral (loan is mintedCoin)": 106,
+   "filter: category Algo-Stables not allowed": 2,
+   "filter: category Stablecoin Wrapper not allowed": 1,
+   "filter: no yield": 10,
+   "filter: category Dual-Token Stablecoin not allowed": 1,
+   "filter: project denied (CeDeFi: yield is earned off-chain (sources report, 2026-10-10))": 1,
+   "filter: TVL under $10M": 515,
+   "carry: (a) not positive at $100K": 29,
+   "carry: 30-day-mean (a) not positive": 1,
+   "LP: (a) not positive": 8,
+   "on the app already": 4,
+   "stability: 90-day σ 1.45pp > 1pp": 2,
+   "stability: 90-day σ 3.70pp > 1pp": 1,
+   "stability: 90-day σ 1.53pp > 1pp": 1,
+   "stability: 90-day σ 1.37pp > 1pp": 1,
+   "stability: 90-day σ 1.24pp > 1pp": 1,
+   "stability: 90-day σ 16.02pp > 1pp": 1,
+   "stability: 90-day σ 1.06pp > 1pp": 1,
+   "stability: 90-day σ 1.83pp > 1pp": 1,
+   "stability: 90-day σ 1.28pp > 1pp": 1,
+   "stability: 90-day σ 1.75pp > 1pp": 1,
+   "stability: 90-day σ 2.43pp > 1pp": 1,
+   "stability: 90-day σ 1.19pp > 1pp": 2,
+   "stability: 90-day σ 1.08pp > 1pp": 1,
+   "stability: 90-day σ 2.33pp > 1pp": 1,
+   "stability: 90-day σ 1.10pp > 1pp": 1,
+   "stability: 90-day σ 1.29pp > 1pp": 1,
+   "stability: 90-day σ 4.79pp > 1pp": 1
+  }
+ },
+ "benchmarks": {
+  "USDC": {
+   "bySize": {
+    "100k": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "candidates": [
+    {
+     "venue": "Aave v3 USDC",
+     "source": "onchain",
+     "labelClass": "projected",
+     "apyBySize": {
+      "100k": 0.04331559679222473,
+      "1m": 0.043324857295003176,
+      "10m": 0.04341746684371662
+     },
+     "borrowUsd": 3285543090.538633
+    },
+    {
+     "venue": "SparkLend USDC",
+     "source": "onchain",
+     "labelClass": "projected",
+     "apyBySize": {
+      "100k": 0.07695717986558323,
+      "1m": null,
+      "10m": null
+     },
+     "borrowUsd": 29582915.027247
+    },
+    {
+     "venue": "Morpho cbBTC/USDC 86%",
+     "source": "onchain",
+     "labelClass": "projected",
+     "apyBySize": {
+      "100k": 0.040104761429448424,
+      "1m": 0.040253118423963216,
+      "10m": 0.09241843969217557
+     },
+     "borrowUsd": 185660476.332223
+    },
+    {
+     "venue": "Morpho WBTC/USDC 86%",
+     "source": "onchain",
+     "labelClass": "projected",
+     "apyBySize": {
+      "100k": 0.0396421857891495,
+      "1m": 0.039901713290085156,
+      "10m": 0.1192967161742206
+     },
+     "borrowUsd": 104390527.800776
+    },
+    {
+     "venue": "Morpho wstETH/USDC 86%",
+     "source": "onchain",
+     "labelClass": "projected",
+     "apyBySize": {
+      "100k": 0.03969444915338922,
+      "1m": 0.05630811520015079,
+      "10m": null
+     },
+     "borrowUsd": 25225089.80464
+    },
+    {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "source": "defillama",
+     "labelClass": "reported",
+     "apyBySize": {
+      "100k": 0.0390329,
+      "1m": 0.0390329,
+      "10m": 0.0390329
+     },
+     "borrowUsd": 38949637
+    },
+    {
+     "venue": "Morpho WEETH/USDC 86%",
+     "source": "defillama",
+     "labelClass": "reported",
+     "apyBySize": {
+      "100k": 0.17005189999999998,
+      "1m": 0.17005189999999998,
+      "10m": 0.17005189999999998
+     },
+     "borrowUsd": 6356738
+    },
+    {
+     "venue": "Morpho WETH/USDC 86%",
+     "source": "defillama",
+     "labelClass": "reported",
+     "apyBySize": {
+      "100k": 0.0396383,
+      "1m": 0.0396383,
+      "10m": 0.0396383
+     },
+     "borrowUsd": 7735313
+    },
+    {
+     "venue": "Morpho WSTETH/USDC 86%",
+     "source": "defillama",
+     "labelClass": "reported",
+     "apyBySize": {
+      "100k": 0.0401016,
+      "1m": 0.0401016,
+      "10m": 0.0401016
+     },
+     "borrowUsd": 8627500
+    }
+   ]
+  },
+  "USDT": {
+   "bySize": {
+    "100k": {
+     "venue": "Morpho WEETH/USDT 77%",
+     "stable": "USDT",
+     "apy": 0.03411,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Morpho WEETH/USDT 77%",
+     "stable": "USDT",
+     "apy": 0.03411,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Morpho WEETH/USDT 77%",
+     "stable": "USDT",
+     "apy": 0.03411,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "candidates": [
+    {
+     "venue": "Aave v3 USDT",
+     "source": "onchain",
+     "labelClass": "projected",
+     "apyBySize": {
+      "100k": 0.041819337134452295,
+      "1m": 0.041831675035274546,
+      "10m": 0.04195506208002114
+     },
+     "borrowUsd": 2353415460.775761
+    },
+    {
+     "venue": "SparkLend USDT",
+     "source": "onchain",
+     "labelClass": "projected",
+     "apyBySize": {
+      "100k": 0.046249606703373705,
+      "1m": 0.05546207269760511,
+      "10m": 0.15216816933134536
+     },
+     "borrowUsd": 293194872.942574
+    },
+    {
+     "venue": "Morpho wstETH/USDT 86%",
+     "source": "onchain",
+     "labelClass": "projected",
+     "apyBySize": {
+      "100k": 0.03438823334796162,
+      "1m": 0.03461712993630898,
+      "10m": 0.10147093436615941
+     },
+     "borrowUsd": 102323826.413669
+    },
+    {
+     "venue": "Morpho CBBTC/USDT 86%",
+     "source": "defillama",
+     "labelClass": "reported",
+     "apyBySize": {
+      "100k": 0.034373,
+      "1m": 0.034373,
+      "10m": 0.034373
+     },
+     "borrowUsd": 51270548
+    },
+    {
+     "venue": "Morpho WEETH/USDT 77%",
+     "source": "defillama",
+     "labelClass": "reported",
+     "apyBySize": {
+      "100k": 0.03411,
+      "1m": 0.03411,
+      "10m": 0.03411
+     },
+     "borrowUsd": 6410087
+    },
+    {
+     "venue": "Morpho WBTC/USDT 86%",
+     "source": "defillama",
+     "labelClass": "reported",
+     "apyBySize": {
+      "100k": 0.0343608,
+      "1m": 0.0343608,
+      "10m": 0.0343608
+     },
+     "borrowUsd": 59974455
+    }
+   ]
+  },
+  "USDe": {
+   "bySize": {
+    "100k": {
+     "venue": "Aave v3 USDe",
+     "stable": "USDe",
+     "apy": 0.07253707458987506,
+     "labelClass": "projected",
+     "source": "onchain"
+    },
+    "1m": {
+     "venue": "Aave v3 USDe",
+     "stable": "USDe",
+     "apy": 0.07253991848919446,
+     "labelClass": "projected",
+     "source": "onchain"
+    },
+    "10m": {
+     "venue": "Aave v3 USDe",
+     "stable": "USDe",
+     "apy": 0.07256835789713459,
+     "labelClass": "projected",
+     "source": "onchain"
+    }
+   },
+   "candidates": [
+    {
+     "venue": "Aave v3 USDe",
+     "source": "onchain",
+     "labelClass": "projected",
+     "apyBySize": {
+      "100k": 0.07253707458987506,
+      "1m": 0.07253991848919446,
+      "10m": 0.07256835789713459
+     },
+     "borrowUsd": 9043919.639382258
+    }
+   ]
+  },
+  "USDS": {
+   "bySize": {
+    "100k": {
+     "venue": "SparkLend USDS",
+     "stable": "USDS",
+     "apy": 0.05001246606246103,
+     "labelClass": "projected",
+     "source": "onchain"
+    },
+    "1m": {
+     "venue": "SparkLend USDS",
+     "stable": "USDS",
+     "apy": 0.05011289197716363,
+     "labelClass": "projected",
+     "source": "onchain"
+    },
+    "10m": {
+     "venue": "SparkLend USDS",
+     "stable": "USDS",
+     "apy": 0.05179464640090002,
+     "labelClass": "projected",
+     "source": "onchain"
+    }
+   },
+   "candidates": [
+    {
+     "venue": "SparkLend USDS",
+     "source": "onchain",
+     "labelClass": "projected",
+     "apyBySize": {
+      "100k": 0.05001246606246103,
+      "1m": 0.05011289197716363,
+      "10m": 0.05179464640090002
+     },
+     "borrowUsd": 459150758.21899617
+    }
+   ]
+  },
+  "PYUSD": {
+   "bySize": {
+    "100k": {
+     "venue": "SparkLend PYUSD",
+     "stable": "PYUSD",
+     "apy": 0.04055570273191809,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "SparkLend PYUSD",
+     "stable": "PYUSD",
+     "apy": 0.04055570273191809,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "SparkLend PYUSD",
+     "stable": "PYUSD",
+     "apy": 0.04055570273191809,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "candidates": [
+    {
+     "venue": "Morpho WEETH/PYUSD 86%",
+     "source": "defillama",
+     "labelClass": "reported",
+     "apyBySize": {
+      "100k": 0.046982100000000006,
+      "1m": 0.046982100000000006,
+      "10m": 0.046982100000000006
+     },
+     "borrowUsd": 22516543
+    },
+    {
+     "venue": "SparkLend PYUSD",
+     "source": "defillama",
+     "labelClass": "reported",
+     "apyBySize": {
+      "100k": 0.04055570273191809,
+      "1m": 0.04055570273191809,
+      "10m": 0.04055570273191809
+     },
+     "borrowUsd": 18360552
+    },
+    {
+     "venue": "Aave v3 PYUSD",
+     "source": "defillama",
+     "labelClass": "reported",
+     "apyBySize": {
+      "100k": 0.0530924225468726,
+      "1m": 0.0530924225468726,
+      "10m": 0.0530924225468726
+     },
+     "borrowUsd": 6096103
+    }
+   ]
+  },
+  "RLUSD": {
+   "bySize": {
+    "100k": {
+     "venue": "Morpho WBTC/RLUSD 86%",
+     "stable": "RLUSD",
+     "apy": 0.024925899999999997,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Morpho WBTC/RLUSD 86%",
+     "stable": "RLUSD",
+     "apy": 0.024925899999999997,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Morpho WBTC/RLUSD 86%",
+     "stable": "RLUSD",
+     "apy": 0.024925899999999997,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "candidates": [
+    {
+     "venue": "Morpho WBTC/RLUSD 86%",
+     "source": "defillama",
+     "labelClass": "reported",
+     "apyBySize": {
+      "100k": 0.024925899999999997,
+      "1m": 0.024925899999999997,
+      "10m": 0.024925899999999997
+     },
+     "borrowUsd": 34150187
+    },
+    {
+     "venue": "Morpho WEETH/RLUSD 86%",
+     "source": "defillama",
+     "labelClass": "reported",
+     "apyBySize": {
+      "100k": 0.0399966,
+      "1m": 0.0399966,
+      "10m": 0.0399966
+     },
+     "borrowUsd": 54793076
+    }
+   ]
+  },
+  "GHO": {
+   "bySize": {
+    "100k": {
+     "venue": "Aave v3 Prime Instance GHO",
+     "stable": "GHO",
+     "apy": 0.038491417524574176,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Aave v3 Prime Instance GHO",
+     "stable": "GHO",
+     "apy": 0.038491417524574176,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Aave v3 Prime Instance GHO",
+     "stable": "GHO",
+     "apy": 0.038491417524574176,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "candidates": [
+    {
+     "venue": "Aave v3 Prime Instance GHO",
+     "source": "defillama",
+     "labelClass": "reported",
+     "apyBySize": {
+      "100k": 0.038491417524574176,
+      "1m": 0.038491417524574176,
+      "10m": 0.038491417524574176
+     },
+     "borrowUsd": 29947235
+    },
+    {
+     "venue": "Aave v3 GHO",
+     "source": "defillama",
+     "labelClass": "reported",
+     "apyBySize": {
+      "100k": 0.04602785990871694,
+      "1m": 0.04602785990871694,
+      "10m": 0.04602785990871694
+     },
+     "borrowUsd": 95011581
+    }
+   ]
+  },
+  "DAI": {
+   "bySize": {
+    "100k": {
+     "venue": "Aave v3 DAI",
+     "stable": "DAI",
+     "apy": 0.047544652928879445,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Aave v3 DAI",
+     "stable": "DAI",
+     "apy": 0.047544652928879445,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Aave v3 DAI",
+     "stable": "DAI",
+     "apy": 0.047544652928879445,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "candidates": [
+    {
+     "venue": "SparkLend DAI",
+     "source": "defillama",
+     "labelClass": "reported",
+     "apyBySize": {
+      "100k": 0.05101903179086473,
+      "1m": 0.05101903179086473,
+      "10m": 0.05101903179086473
+     },
+     "borrowUsd": 205945316
+    },
+    {
+     "venue": "Aave v3 DAI",
+     "source": "defillama",
+     "labelClass": "reported",
+     "apyBySize": {
+      "100k": 0.047544652928879445,
+      "1m": 0.047544652928879445,
+      "10m": 0.047544652928879445
+     },
+     "borrowUsd": 105437602
+    }
+   ]
+  },
+  "USDtb": {
+   "bySize": {
+    "100k": {
+     "venue": "Aave v3 USDTB",
+     "stable": "USDtb",
+     "apy": 0.039370768749308525,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Aave v3 USDTB",
+     "stable": "USDtb",
+     "apy": 0.039370768749308525,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Aave v3 USDTB",
+     "stable": "USDtb",
+     "apy": 0.039370768749308525,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "candidates": [
+    {
+     "venue": "Aave v3 USDTB",
+     "source": "defillama",
+     "labelClass": "reported",
+     "apyBySize": {
+      "100k": 0.039370768749308525,
+      "1m": 0.039370768749308525,
+      "10m": 0.039370768749308525
+     },
+     "borrowUsd": 8268301
+    }
+   ]
+  }
+ },
+ "rows": [
+  {
+   "key": "1:0xbeeff047c03714965a54b671a37c18bef6b96210",
+   "aliases": [
+    "llama:1b33f341-1dc2-446a-856e-caf900563ae2"
+   ],
+   "label": "RESERVOIRUSDC",
+   "protocol": "morpho-blue",
+   "category": "Lending",
+   "kind": "morpho-vault-v2",
+   "stable": "USDC",
+   "stables": [
+    "USDC"
+   ],
+   "exposure": "single",
+   "address": "0xbeeff047c03714965a54b671a37c18bef6b96210",
+   "tvlUsd": 12009639,
+   "count": 312,
+   "apy": 0.0693992,
+   "apyBase": 0.061057499999999994,
+   "apyReward": 0.0083417,
+   "apyMean30d": 0.0709818,
+   "venueNet": {
+    "100k": {
+     "apy": 0.06950849724338223,
+     "apr": 0.0671991945703624,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.06119115940434886,
+     "apr": 0.059392012493211806,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "carryA": {
+    "100k": {
+     "apy": 0.03047559724338223,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": {
+     "apy": 0.02215825940434886,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": 0.031948899999999995,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.06119115940434886,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.06950849724338223,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.8067175327379817,
+    "median90": 0.06857339999999999,
+    "spikeRatio": 1.0120425704427665,
+    "points": 91,
+    "ok": true
+   },
+   "verification": {
+    "ok": true,
+    "checks": [
+     "code",
+     "asset",
+     "tvl",
+     "trailing-7d vs base APY"
+    ],
+    "trailing7dApy": 0.06209662597860244
+   },
+   "flags": [
+    "history-90d",
+    "persistent"
+   ],
+   "list": "ranked",
+   "rank": 1,
+   "status": "STILL",
+   "weeksInRow": 7,
+   "persistent": true,
+   "readiness": {
+    "tier": "needs-adapter",
+    "blockers": [
+     "no adapter for this venue type"
+    ],
+    "route": "needs an adapter: Morpho Vault V2 reports maxWithdraw = 0, so a CuratorVault could not withdraw"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "average",
+    "base": 0.06170067646314096,
+    "withRewards": 0.07008726982133719,
+    "spread": {
+     "base": 0.001039125978602444,
+     "withRewards": 0.000980190127212885
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.061057499999999994,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/1b33f341-1dc2-446a-856e-caf900563ae2",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.0693992,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/1b33f341-1dc2-446a-856e-caf900563ae2",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "morpho-api",
+      "label": "Morpho API net APY, no rewards",
+      "basis": "base",
+      "value": 0.06194790341082044,
+      "asOf": 1796065645,
+      "url": "https://app.morpho.org/ethereum/vault/0xBEeFF047C03714965a54b671A37C18beF6b96210",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "morpho-api",
+      "label": "Morpho API net APY",
+      "basis": "with-rewards",
+      "value": 0.07037939012721288,
+      "asOf": 1796065645,
+      "url": "https://app.morpho.org/ethereum/vault/0xBEeFF047C03714965a54b671A37C18beF6b96210",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "onchain-7d",
+      "label": "On-chain 7-day share-price growth",
+      "basis": "base",
+      "value": 0.06209662597860244,
+      "asOf": 1796064599,
+      "url": "https://etherscan.io/address/0xbeeff047c03714965a54b671a37c18bef6b96210",
+      "status": "ok",
+      "averaged": true,
+      "note": "enters “with rewards” as this + the mean reward (0.84pp)"
+     }
+    ]
+   },
+   "alsoBehindRoutes": [
+    "USDC → Morpho Vault V2"
+   ]
+  },
+  {
+   "key": "1:0x500ae64100d7dbdb640531085c2f5d40cdc8930d",
+   "aliases": [
+    "llama:37ba6878-526b-51a9-9bea-8b18986d9eb3"
+   ],
+   "label": "ARMUSDTS",
+   "protocol": "morpho-blue",
+   "category": "Lending",
+   "kind": "morpho-vault-v2",
+   "stable": "USDT",
+   "stables": [
+    "USDT"
+   ],
+   "exposure": "single",
+   "address": "0x500ae64100d7dbdb640531085c2f5d40cdc8930d",
+   "tvlUsd": 11700370,
+   "count": 90,
+   "apy": 0.0574512,
+   "apyBase": 0.0574512,
+   "apyReward": 0,
+   "apyMean30d": 0.061172000000000004,
+   "venueNet": {
+    "100k": {
+     "apy": 0.05787571039188296,
+     "apr": 0.05626285053515125,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.05787571039188296,
+     "apr": 0.05626285053515125,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": {
+     "venue": "Morpho WEETH/USDT 77%",
+     "stable": "USDT",
+     "apy": 0.03411,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Morpho WEETH/USDT 77%",
+     "stable": "USDT",
+     "apy": 0.03411,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Morpho WEETH/USDT 77%",
+     "stable": "USDT",
+     "apy": 0.03411,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "carryA": {
+    "100k": {
+     "apy": 0.02376571039188296,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": {
+     "apy": 0.02376571039188296,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": 0.027062000000000003,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.05787571039188296,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.05787571039188296,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.8748922455797092,
+    "median90": 0.054571699999999994,
+    "spikeRatio": 1.0527654443603554,
+    "points": 90,
+    "ok": true
+   },
+   "verification": {
+    "ok": true,
+    "checks": [
+     "code",
+     "asset",
+     "tvl",
+     "trailing-7d vs base APY"
+    ],
+    "trailing7dApy": 0.05375709638884474
+   },
+   "flags": [
+    "source-disagreement",
+    "history-90d",
+    "persistent"
+   ],
+   "list": "ranked",
+   "rank": 2,
+   "status": "STILL",
+   "weeksInRow": 3,
+   "persistent": true,
+   "readiness": {
+    "tier": "not-deployable",
+    "blockers": [
+     "asset is not USDC (DeploymentVaultFactory.sol:322, CuratorAllocator.sol:92)"
+    ],
+    "route": "not deployable yet (vaults hold USDC)"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "average",
+    "base": 0.058370358940534696,
+    "withRewards": 0.058370358940534696,
+    "spread": {
+     "base": 0.010145684043914624,
+     "withRewards": 0.0064515804327593615
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.0574512,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/37ba6878-526b-51a9-9bea-8b18986d9eb3",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.0574512,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/37ba6878-526b-51a9-9bea-8b18986d9eb3",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "morpho-api",
+      "label": "Morpho API net APY, no rewards",
+      "basis": "base",
+      "value": 0.06390278043275936,
+      "asOf": 1796065645,
+      "url": "https://app.morpho.org/ethereum/vault/0x500aE64100D7DbDb640531085C2F5d40cDC8930D",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "morpho-api",
+      "label": "Morpho API net APY",
+      "basis": "with-rewards",
+      "value": 0.06390278043275936,
+      "asOf": 1796065645,
+      "url": "https://app.morpho.org/ethereum/vault/0x500aE64100D7DbDb640531085C2F5d40cDC8930D",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "onchain-7d",
+      "label": "On-chain 7-day share-price growth",
+      "basis": "base",
+      "value": 0.05375709638884474,
+      "asOf": 1796064599,
+      "url": "https://etherscan.io/address/0x500ae64100d7dbdb640531085c2f5d40cdc8930d",
+      "status": "ok",
+      "averaged": true,
+      "note": "enters “with rewards” as this + the mean reward (0.00pp)"
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": "1:0x55c1b6e461a6334b567baf0feb5d728715446f05",
+   "aliases": [
+    "llama:d73fcfed-a2ca-5314-a94b-a841982df77f"
+   ],
+   "label": "PENDLEUSDC",
+   "protocol": "morpho-blue",
+   "category": "Lending",
+   "kind": "morpho-vault-v2",
+   "stable": "USDC",
+   "stables": [
+    "USDC"
+   ],
+   "exposure": "single",
+   "address": "0x55c1b6e461a6334b567baf0feb5d728715446f05",
+   "tvlUsd": 22665892,
+   "count": 112,
+   "apy": 0.06126210000000001,
+   "apyBase": 0.0595851,
+   "apyReward": 0.0016769999999999999,
+   "apyMean30d": 0.0655328,
+   "venueNet": {
+    "100k": {
+     "apy": 0.060960146257781005,
+     "apr": 0.059174296492600545,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.058641867629956504,
+     "apr": 0.05698682965962841,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.059285094424633034,
+     "apr": 0.05759424136548726,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.057030517036120915,
+     "apr": 0.05546357783946775,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "carryA": {
+    "100k": {
+     "apy": 0.021927246257781002,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": {
+     "apy": 0.0196089676299565,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "10m": null
+   },
+   "carryABase": {
+    "100k": {
+     "apy": 0.02025219442463303,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": {
+     "apy": 0.017997617036120912,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "10m": null
+   },
+   "carryA30d": 0.0264999,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.059285094424633034,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.060960146257781005,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": 0.057030517036120915,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.058641867629956504,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.6902725107295002,
+    "median90": 0.0660602,
+    "spikeRatio": 0.9273677645541492,
+    "points": 91,
+    "ok": true
+   },
+   "verification": {
+    "ok": true,
+    "checks": [
+     "code",
+     "asset",
+     "tvl",
+     "trailing-7d vs base APY"
+    ],
+    "trailing7dApy": 0.060088525215511224
+   },
+   "flags": [
+    "history-90d",
+    "persistent"
+   ],
+   "list": "ranked",
+   "rank": 3,
+   "status": "STILL",
+   "weeksInRow": 8,
+   "persistent": true,
+   "readiness": {
+    "tier": "needs-adapter",
+    "blockers": [
+     "no adapter for this venue type"
+    ],
+    "route": "needs an adapter: Morpho Vault V2 reports maxWithdraw = 0, so a CuratorVault could not withdraw"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "average",
+    "base": 0.05954665525102642,
+    "withRewards": 0.061229097271302914,
+    "spread": {
+     "base": 0.001122184677943193,
+     "withRewards": 0.0006078754218789909
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.0595851,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/d73fcfed-a2ca-5314-a94b-a841982df77f",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.06126210000000001,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/d73fcfed-a2ca-5314-a94b-a841982df77f",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "morpho-api",
+      "label": "Morpho API net APY, no rewards",
+      "basis": "base",
+      "value": 0.05896634053756803,
+      "asOf": 1796065645,
+      "url": "https://app.morpho.org/ethereum/vault/0x55C1B6e461a6334B567bAF0FEb5D728715446f05",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "morpho-api",
+      "label": "Morpho API net APY",
+      "basis": "with-rewards",
+      "value": 0.060654224578121016,
+      "asOf": 1796065645,
+      "url": "https://app.morpho.org/ethereum/vault/0x55C1B6e461a6334B567bAF0FEb5D728715446f05",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "onchain-7d",
+      "label": "On-chain 7-day share-price growth",
+      "basis": "base",
+      "value": 0.060088525215511224,
+      "asOf": 1796064599,
+      "url": "https://etherscan.io/address/0x55c1b6e461a6334b567baf0feb5d728715446f05",
+      "status": "ok",
+      "averaged": true,
+      "note": "enters “with rewards” as this + the mean reward (0.17pp)"
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": "1:0x9a1d6bd5b8642c41f25e0958129b85f8e1176f3e",
+   "aliases": [
+    "llama:ff113246-f6e0-4e10-b92c-abd3cd1d7dd6"
+   ],
+   "label": "GTUSDCF",
+   "protocol": "morpho-blue",
+   "category": "Lending",
+   "kind": "morpho-vault-v2",
+   "stable": "USDC",
+   "stables": [
+    "USDC"
+   ],
+   "exposure": "single",
+   "address": "0x9a1d6bd5b8642c41f25e0958129b85f8e1176f3e",
+   "tvlUsd": 21327853,
+   "count": 362,
+   "apy": 0.0597226,
+   "apyBase": 0.0597226,
+   "apyReward": 0,
+   "apyMean30d": 0.060730000000000006,
+   "venueNet": {
+    "100k": {
+     "apy": 0.05816358157207438,
+     "apr": 0.05653493544686399,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.05581910073843279,
+     "apr": 0.05431686449059228,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.05816358157207438,
+     "apr": 0.05653493544686399,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.05581910073843279,
+     "apr": 0.05431686449059228,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "carryA": {
+    "100k": {
+     "apy": 0.019130681572074378,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": {
+     "apy": 0.016786200738432788,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "10m": null
+   },
+   "carryABase": {
+    "100k": {
+     "apy": 0.019130681572074378,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": {
+     "apy": 0.016786200738432788,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "10m": null
+   },
+   "carryA30d": 0.021697100000000004,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.05816358157207438,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.05816358157207438,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": 0.05581910073843279,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.05581910073843279,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.79872679322014,
+    "median90": 0.058365099999999996,
+    "spikeRatio": 1.0232587625138998,
+    "points": 91,
+    "ok": true
+   },
+   "verification": {
+    "ok": true,
+    "checks": [
+     "code",
+     "asset",
+     "tvl",
+     "trailing-7d vs base APY"
+    ],
+    "trailing7dApy": 0.05917976351089238
+   },
+   "flags": [
+    "history-90d",
+    "persistent"
+   ],
+   "list": "ranked",
+   "rank": 4,
+   "status": "STILL",
+   "weeksInRow": 8,
+   "persistent": true,
+   "readiness": {
+    "tier": "needs-adapter",
+    "blockers": [
+     "no adapter for this venue type"
+    ],
+    "route": "needs an adapter: Morpho Vault V2 reports maxWithdraw = 0, so a CuratorVault could not withdraw"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "average",
+    "base": 0.058436293417809974,
+    "withRewards": 0.058436293417809974,
+    "spread": {
+     "base": 0.0033160832574624585,
+     "withRewards": 0.0033160832574624585
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.0597226,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/ff113246-f6e0-4e10-b92c-abd3cd1d7dd6",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.0597226,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/ff113246-f6e0-4e10-b92c-abd3cd1d7dd6",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "morpho-api",
+      "label": "Morpho API net APY, no rewards",
+      "basis": "base",
+      "value": 0.05640651674253754,
+      "asOf": 1796065645,
+      "url": "https://app.morpho.org/ethereum/vault/0x9a1D6bd5b8642C41F25e0958129B85f8E1176F3e",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "morpho-api",
+      "label": "Morpho API net APY",
+      "basis": "with-rewards",
+      "value": 0.05640651674253754,
+      "asOf": 1796065645,
+      "url": "https://app.morpho.org/ethereum/vault/0x9a1D6bd5b8642C41F25e0958129B85f8E1176F3e",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "onchain-7d",
+      "label": "On-chain 7-day share-price growth",
+      "basis": "base",
+      "value": 0.05917976351089238,
+      "asOf": 1796064599,
+      "url": "https://etherscan.io/address/0x9a1d6bd5b8642c41f25e0958129b85f8e1176f3e",
+      "status": "ok",
+      "averaged": true,
+      "note": "enters “with rewards” as this + the mean reward (0.00pp)"
+     }
+    ]
+   },
+   "alsoBehindRoutes": [
+    "USDC → Morpho Vault V2"
+   ]
+  },
+  {
+   "key": "1:0x80ac24aa929eaf5013f6436cda2a7ba190f5cc0b",
+   "aliases": [
+    "llama:43641cf5-a92e-416b-bce9-27113d3c0db6"
+   ],
+   "label": "USDC · Syrup USDC",
+   "protocol": "maple",
+   "category": "Lending",
+   "kind": "erc4626",
+   "stable": "USDC",
+   "stables": [
+    "USDC"
+   ],
+   "exposure": "single",
+   "address": "0x80ac24aa929eaf5013f6436cda2a7ba190f5cc0b",
+   "tvlUsd": 602733499,
+   "count": 490,
+   "apy": 0.05248440000000001,
+   "apyBase": 0.05248440000000001,
+   "apyReward": 0,
+   "apyMean30d": 0.0518281,
+   "venueNet": {
+    "100k": {
+     "apy": 0.05246000106462859,
+     "apr": 0.05113028211316882,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.052381797683440756,
+     "apr": 0.051055974028570414,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": 0.051612399274637635,
+     "apr": 0.05032460467003177,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.05246000106462859,
+     "apr": 0.05113028211316882,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.052381797683440756,
+     "apr": 0.051055974028570414,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": 0.051612399274637635,
+     "apr": 0.05032460467003177,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    }
+   },
+   "bench": {
+    "100k": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "carryA": {
+    "100k": {
+     "apy": 0.013427101064628591,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": {
+     "apy": 0.013348897683440754,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "10m": {
+     "apy": 0.012579499274637633,
+     "bound": "exact",
+     "labelClass": "reported"
+    }
+   },
+   "carryABase": {
+    "100k": {
+     "apy": 0.013427101064628591,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": {
+     "apy": 0.013348897683440754,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "10m": {
+     "apy": 0.012579499274637633,
+     "bound": "exact",
+     "labelClass": "reported"
+    }
+   },
+   "carryA30d": 0.0127952,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.05246000106462859,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.05246000106462859,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": 0.052381797683440756,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.052381797683440756,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": 0.051612399274637635,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.051612399274637635,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.09479558329171757,
+    "median90": 0.0514424,
+    "spikeRatio": 1.0202556645879663,
+    "points": 91,
+    "ok": true
+   },
+   "verification": {
+    "ok": true,
+    "checks": [
+     "code",
+     "asset",
+     "tvl",
+     "trailing-7d vs base APY"
+    ],
+    "trailing7dApy": 0.05245300949126763
+   },
+   "flags": [
+    "history-90d"
+   ],
+   "list": "ranked",
+   "rank": 5,
+   "status": "STILL",
+   "weeksInRow": 2,
+   "persistent": false,
+   "readiness": {
+    "tier": "needs-adapter",
+    "blockers": [
+     "no adapter for a queued-exit venue"
+    ],
+    "route": "needs an adapter: exits wait on a queue or cooldown, so a vault could not withdraw on demand"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "average",
+    "base": 0.052468704745633823,
+    "withRewards": 0.052468704745633823,
+    "spread": {
+     "base": 0.000031390508732374867,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.05248440000000001,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/43641cf5-a92e-416b-bce9-27113d3c0db6",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.05248440000000001,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/43641cf5-a92e-416b-bce9-27113d3c0db6",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "onchain-7d",
+      "label": "On-chain 7-day share-price growth",
+      "basis": "base",
+      "value": 0.05245300949126763,
+      "asOf": 1796064599,
+      "url": "https://etherscan.io/address/0x80ac24aa929eaf5013f6436cda2a7ba190f5cc0b",
+      "status": "ok",
+      "averaged": true,
+      "note": "enters “with rewards” as this + the mean reward (0.00pp)"
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": "1:0x356b8d89c1e1239cbbb9de4815c39a1474d5ba7d",
+   "aliases": [
+    "llama:8edfdf02-cdbb-43f7-bca6-954e5fe56813"
+   ],
+   "label": "USDT · Syrup USDT",
+   "protocol": "maple",
+   "category": "Lending",
+   "kind": "erc4626",
+   "stable": "USDT",
+   "stables": [
+    "USDT"
+   ],
+   "exposure": "single",
+   "address": "0x356b8d89c1e1239cbbb9de4815c39a1474d5ba7d",
+   "tvlUsd": 237892451,
+   "count": 490,
+   "apy": 0.047677,
+   "apyBase": 0.047677,
+   "apyReward": 0,
+   "apyMean30d": 0.0495232,
+   "venueNet": {
+    "100k": {
+     "apy": 0.04706330634213064,
+     "apr": 0.04598939457064842,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.04688600071555847,
+     "apr": 0.04582004412228913,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": 0.04518375441988557,
+     "apr": 0.0441927115085908,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.04706330634213064,
+     "apr": 0.04598939457064842,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.04688600071555847,
+     "apr": 0.04582004412228913,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": 0.04518375441988557,
+     "apr": 0.0441927115085908,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    }
+   },
+   "bench": {
+    "100k": {
+     "venue": "Morpho WEETH/USDT 77%",
+     "stable": "USDT",
+     "apy": 0.03411,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Morpho WEETH/USDT 77%",
+     "stable": "USDT",
+     "apy": 0.03411,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Morpho WEETH/USDT 77%",
+     "stable": "USDT",
+     "apy": 0.03411,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "carryA": {
+    "100k": {
+     "apy": 0.012953306342130641,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": {
+     "apy": 0.01277600071555847,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "10m": {
+     "apy": 0.011073754419885569,
+     "bound": "exact",
+     "labelClass": "reported"
+    }
+   },
+   "carryABase": {
+    "100k": {
+     "apy": 0.012953306342130641,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": {
+     "apy": 0.01277600071555847,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "10m": {
+     "apy": 0.011073754419885569,
+     "bound": "exact",
+     "labelClass": "reported"
+    }
+   },
+   "carryA30d": 0.015413200000000002,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.04706330634213064,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.04706330634213064,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": 0.04688600071555847,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.04688600071555847,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": 0.04518375441988557,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.04518375441988557,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.2801408291183017,
+    "median90": 0.0495212,
+    "spikeRatio": 0.9627593838598418,
+    "points": 91,
+    "ok": true
+   },
+   "verification": {
+    "ok": true,
+    "checks": [
+     "code",
+     "asset",
+     "tvl",
+     "trailing-7d vs base APY"
+    ],
+    "trailing7dApy": 0.04648917956092702
+   },
+   "flags": [
+    "history-90d"
+   ],
+   "list": "ranked",
+   "rank": 6,
+   "status": "STILL",
+   "weeksInRow": 2,
+   "persistent": false,
+   "readiness": {
+    "tier": "not-deployable",
+    "blockers": [
+     "asset is not USDC (DeploymentVaultFactory.sol:322, CuratorAllocator.sol:92)"
+    ],
+    "route": "not deployable yet (vaults hold USDC)"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "average",
+    "base": 0.04708308978046351,
+    "withRewards": 0.04708308978046351,
+    "spread": {
+     "base": 0.0011878204390729785,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.047677,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/8edfdf02-cdbb-43f7-bca6-954e5fe56813",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.047677,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/8edfdf02-cdbb-43f7-bca6-954e5fe56813",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "onchain-7d",
+      "label": "On-chain 7-day share-price growth",
+      "basis": "base",
+      "value": 0.04648917956092702,
+      "asOf": 1796064599,
+      "url": "https://etherscan.io/address/0x356b8d89c1e1239cbbb9de4815c39a1474d5ba7d",
+      "status": "ok",
+      "averaged": true,
+      "note": "enters “with rewards” as this + the mean reward (0.00pp)"
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": "1:0xe1753f2e00940cc31213dd92013cf019dfe4ca1d",
+   "aliases": [
+    "llama:19d024ed-9c70-4323-9a81-fe873ea5f0e0"
+   ],
+   "label": "SGHO",
+   "protocol": "aave-v3",
+   "category": "Lending",
+   "kind": "erc4626",
+   "stable": "GHO",
+   "stables": [
+    "GHO"
+   ],
+   "exposure": "single",
+   "address": "0xe1753f2e00940cc31213dd92013cf019dfe4ca1d",
+   "tvlUsd": 198270795,
+   "count": 198,
+   "apy": 0.045,
+   "apyBase": 0.045,
+   "apyReward": null,
+   "apyMean30d": 0.045,
+   "venueNet": {
+    "100k": {
+     "apy": 0.045490883759972824,
+     "apr": 0.04448652034587981,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.04528542567774871,
+     "apr": 0.044289982742160054,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.045490883759972824,
+     "apr": 0.04448652034587981,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.04528542567774871,
+     "apr": 0.044289982742160054,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": {
+     "venue": "Aave v3 Prime Instance GHO",
+     "stable": "GHO",
+     "apy": 0.038491417524574176,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Aave v3 Prime Instance GHO",
+     "stable": "GHO",
+     "apy": 0.038491417524574176,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Aave v3 Prime Instance GHO",
+     "stable": "GHO",
+     "apy": 0.038491417524574176,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "carryA": {
+    "100k": {
+     "apy": 0.006999466235398648,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": {
+     "apy": 0.006794008153174533,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "10m": null
+   },
+   "carryABase": {
+    "100k": {
+     "apy": 0.006999466235398648,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": {
+     "apy": 0.006794008153174533,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "10m": null
+   },
+   "carryA30d": 0.006508582475425823,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.045490883759972824,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.045490883759972824,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": 0.04528542567774871,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.04528542567774871,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0,
+    "median90": 0.045,
+    "spikeRatio": 1,
+    "points": 91,
+    "ok": true
+   },
+   "verification": {
+    "ok": true,
+    "checks": [
+     "code",
+     "asset",
+     "tvl",
+     "trailing-7d vs base APY"
+    ],
+    "trailing7dApy": 0.04602765514929619
+   },
+   "flags": [
+    "history-90d",
+    "persistent"
+   ],
+   "list": "ranked",
+   "rank": 7,
+   "status": "STILL",
+   "weeksInRow": 8,
+   "persistent": true,
+   "readiness": {
+    "tier": "not-deployable",
+    "blockers": [
+     "asset is not USDC (DeploymentVaultFactory.sol:322, CuratorAllocator.sol:92)"
+    ],
+    "route": "not deployable yet (vaults hold USDC)"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "average",
+    "base": 0.04551382757464809,
+    "withRewards": 0.04551382757464809,
+    "spread": {
+     "base": 0.0010276551492961888,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.045,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/19d024ed-9c70-4323-9a81-fe873ea5f0e0",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.045,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/19d024ed-9c70-4323-9a81-fe873ea5f0e0",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "onchain-7d",
+      "label": "On-chain 7-day share-price growth",
+      "basis": "base",
+      "value": 0.04602765514929619,
+      "asOf": 1796064599,
+      "url": "https://etherscan.io/address/0xe1753f2e00940cc31213dd92013cf019dfe4ca1d",
+      "status": "ok",
+      "averaged": true,
+      "note": "enters “with rewards” as this + the mean reward (0.00pp)"
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": "1:0xa2eaad0d586cf9fd73bb2c09cf6a7e3e187d68cd",
+   "aliases": [
+    "llama:d2a99602-b0c7-4f6a-a329-82bdaad3df0c"
+   ],
+   "label": "ARMUSDCS",
+   "protocol": "morpho-blue",
+   "category": "Lending",
+   "kind": "morpho-vault-v2",
+   "stable": "USDC",
+   "stables": [
+    "USDC"
+   ],
+   "exposure": "single",
+   "address": "0xa2eaad0d586cf9fd73bb2c09cf6a7e3e187d68cd",
+   "tvlUsd": 40980949,
+   "count": 221,
+   "apy": 0.0460692,
+   "apyBase": 0.045565499999999995,
+   "apyReward": 0.0005036999999999999,
+   "apyMean30d": 0.058146699999999996,
+   "venueNet": {
+    "100k": {
+     "apy": 0.04557297088727834,
+     "apr": 0.04456503265641041,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.04459596405976354,
+     "apr": 0.04363017338993193,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.04507315415278097,
+     "apr": 0.04408688694056357,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.04410686254423484,
+     "apr": 0.04316184298099231,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "carryA": {
+    "100k": {
+     "apy": 0.006540070887278336,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": {
+     "apy": 0.005563064059763541,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "10m": null
+   },
+   "carryABase": {
+    "100k": {
+     "apy": 0.00604025415278097,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": {
+     "apy": 0.005073962544234839,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "10m": null
+   },
+   "carryA30d": 0.019113799999999993,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.04507315415278097,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.04557297088727834,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": 0.04410686254423484,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.04459596405976354,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.9079123757540091,
+    "median90": 0.053450899999999996,
+    "spikeRatio": 0.8618975545781268,
+    "points": 91,
+    "ok": true
+   },
+   "verification": {
+    "ok": true,
+    "checks": [
+     "code",
+     "asset",
+     "tvl",
+     "trailing-7d vs base APY"
+    ],
+    "trailing7dApy": 0.04411315057547416
+   },
+   "flags": [
+    "history-90d",
+    "persistent"
+   ],
+   "list": "ranked",
+   "rank": 8,
+   "status": "STILL",
+   "weeksInRow": 8,
+   "persistent": true,
+   "readiness": {
+    "tier": "needs-adapter",
+    "blockers": [
+     "no adapter for this venue type"
+    ],
+    "route": "needs an adapter: Morpho Vault V2 reports maxWithdraw = 0, so a CuratorVault could not withdraw"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "average",
+    "base": 0.04518313978086582,
+    "withRewards": 0.04568417614728166,
+    "spread": {
+     "base": 0.0017576181916491296,
+     "withRewards": 0.00029994149995498515
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.045565499999999995,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/d2a99602-b0c7-4f6a-a329-82bdaad3df0c",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.0460692,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/d2a99602-b0c7-4f6a-a329-82bdaad3df0c",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "morpho-api",
+      "label": "Morpho API net APY, no rewards",
+      "basis": "base",
+      "value": 0.04587076876712329,
+      "asOf": 1796065645,
+      "url": "https://app.morpho.org/ethereum/vault/0xA2EAaD0D586cF9FD73bb2c09cF6A7E3e187D68cd",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "morpho-api",
+      "label": "Morpho API net APY",
+      "basis": "with-rewards",
+      "value": 0.04636914149995498,
+      "asOf": 1796065645,
+      "url": "https://app.morpho.org/ethereum/vault/0xA2EAaD0D586cF9FD73bb2c09cF6A7E3e187D68cd",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "onchain-7d",
+      "label": "On-chain 7-day share-price growth",
+      "basis": "base",
+      "value": 0.04411315057547416,
+      "asOf": 1796064599,
+      "url": "https://etherscan.io/address/0xa2eaad0d586cf9fd73bb2c09cf6a7e3e187d68cd",
+      "status": "ok",
+      "averaged": true,
+      "note": "enters “with rewards” as this + the mean reward (0.05pp)"
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": "1:0x280839980a7ed0d7717f64125fe241012e5f5815",
+   "aliases": [
+    "llama:e7fdda30-ce71-5dea-8b3a-dd43de77ce55"
+   ],
+   "label": "STRUSD · 7 days unstaking",
+   "protocol": "tori-finance",
+   "category": "Basis Trading",
+   "kind": "erc4626",
+   "stable": "trUSD",
+   "stables": [
+    "trUSD"
+   ],
+   "exposure": "single",
+   "address": "0x280839980a7ed0d7717f64125fe241012e5f5815",
+   "tvlUsd": 65638955,
+   "count": 147,
+   "apy": 0.10203129999999999,
+   "apyBase": 0.10203129999999999,
+   "apyReward": null,
+   "apyMean30d": 0.1017074,
+   "venueNet": {
+    "100k": {
+     "apy": 0.10171797324504467,
+     "apr": 0.09687075533178416,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.10034420956701971,
+     "apr": 0.0956230486439645,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.10171797324504467,
+     "apr": 0.09687075533178416,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.10034420956701971,
+     "apr": 0.0956230486439645,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": null,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.10171797324504467,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.10171797324504467,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": 0.10034420956701971,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.10034420956701971,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.6535887313719567,
+    "median90": 0.10203010000000001,
+    "spikeRatio": 1.0000117612351649,
+    "points": 91,
+    "ok": true
+   },
+   "verification": {
+    "ok": true,
+    "checks": [
+     "code",
+     "asset",
+     "tvl",
+     "trailing-7d vs apyBase7d"
+    ],
+    "trailing7dApy": 0.10171457821659247
+   },
+   "flags": [
+    "basis-trading",
+    "history-90d"
+   ],
+   "list": "no-benchmark",
+   "rank": null,
+   "unrankedReason": "no same-stable borrow market",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "not-deployable",
+    "blockers": [
+     "asset is not USDC (DeploymentVaultFactory.sol:322, CuratorAllocator.sol:92)"
+    ],
+    "route": "not deployable yet (vaults hold USDC)"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "average",
+    "base": 0.10187293910829623,
+    "withRewards": 0.10187293910829623,
+    "spread": {
+     "base": 0.0003167217834075253,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.10203129999999999,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/e7fdda30-ce71-5dea-8b3a-dd43de77ce55",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.10203129999999999,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/e7fdda30-ce71-5dea-8b3a-dd43de77ce55",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "onchain-7d",
+      "label": "On-chain 7-day share-price growth",
+      "basis": "base",
+      "value": 0.10171457821659247,
+      "asOf": 1796064599,
+      "url": "https://etherscan.io/address/0x280839980a7ed0d7717f64125fe241012e5f5815",
+      "status": "ok",
+      "averaged": true,
+      "note": "enters “with rewards” as this + the mean reward (0.00pp)"
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": "1:0xd3fd63209fa2d55b07a0f6db36c2f43900be3094",
+   "aliases": [
+    "llama:d646f32f-d5af-4e34-a29f-8ebeea6a8520"
+   ],
+   "label": "WSRUSD",
+   "protocol": "reservoir-protocol",
+   "category": "CDP",
+   "kind": "erc4626",
+   "stable": "rUSD",
+   "stables": [
+    "rUSD"
+   ],
+   "exposure": "single",
+   "address": "0xd3fd63209fa2d55b07a0f6db36c2f43900be3094",
+   "tvlUsd": 94600266,
+   "count": 444,
+   "apy": 0.0600423,
+   "apyBase": null,
+   "apyReward": null,
+   "apyMean30d": 0.060870499999999994,
+   "venueNet": {
+    "100k": {
+     "apy": 0.05995776857952964,
+     "apr": 0.05822906636759565,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.05939331416973148,
+     "apr": 0.05769639914908819,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.05995776857952964,
+     "apr": 0.05822906636759565,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.05939331416973148,
+     "apr": 0.05769639914908819,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": null,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.05995776857952964,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.05995776857952964,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": 0.05939331416973148,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.05939331416973148,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.25976957669278367,
+    "median90": 0.0600423,
+    "spikeRatio": 1,
+    "points": 91,
+    "ok": true
+   },
+   "verification": {
+    "ok": true,
+    "checks": [
+     "code",
+     "asset",
+     "tvl",
+     "trailing-7d vs base APY"
+    ],
+    "trailing7dApy": 0.05999999741273454
+   },
+   "flags": [
+    "history-90d"
+   ],
+   "list": "no-benchmark",
+   "rank": null,
+   "unrankedReason": "no same-stable borrow market",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "not-deployable",
+    "blockers": [
+     "asset is not USDC (DeploymentVaultFactory.sol:322, CuratorAllocator.sol:92)"
+    ],
+    "route": "not deployable yet (vaults hold USDC)"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "average",
+    "base": 0.06002114870636727,
+    "withRewards": 0.06002114870636727,
+    "spread": {
+     "base": 0.00004230258726545949,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.0600423,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/d646f32f-d5af-4e34-a29f-8ebeea6a8520",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.0600423,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/d646f32f-d5af-4e34-a29f-8ebeea6a8520",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "onchain-7d",
+      "label": "On-chain 7-day share-price growth",
+      "basis": "base",
+      "value": 0.05999999741273454,
+      "asOf": 1796064599,
+      "url": "https://etherscan.io/address/0xd3fd63209fa2d55b07a0f6db36c2f43900be3094",
+      "status": "ok",
+      "averaged": true,
+      "note": "enters “with rewards” as this + the mean reward (0.00pp)"
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": "1:0xdbdc1ef57537e34680b898e1febd3d68c7389bcb",
+   "aliases": [
+    "llama:8fa2e60e-365a-41fc-8d50-fadde5041f94"
+   ],
+   "label": "SIUSD · Staked iUSD",
+   "protocol": "infinifi",
+   "category": "Yield",
+   "kind": "erc4626",
+   "stable": "iUSD",
+   "stables": [
+    "iUSD"
+   ],
+   "exposure": "single",
+   "address": "0xdbdc1ef57537e34680b898e1febd3d68c7389bcb",
+   "tvlUsd": 44854415,
+   "count": 525,
+   "apy": 0.060115,
+   "apyBase": 0.060115,
+   "apyReward": null,
+   "apyMean30d": 0.0646803,
+   "venueNet": {
+    "100k": {
+     "apy": 0.05855772587325409,
+     "apr": 0.056907345649708035,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.05740839372528255,
+     "apr": 0.055821002867224606,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.05855772587325409,
+     "apr": 0.056907345649708035,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.05740839372528255,
+     "apr": 0.055821002867224606,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": null,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.05855772587325409,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.05855772587325409,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": 0.05740839372528255,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.05740839372528255,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.609549523762303,
+    "median90": 0.064555,
+    "spikeRatio": 0.9312214390829525,
+    "points": 91,
+    "ok": true
+   },
+   "verification": {
+    "ok": true,
+    "checks": [
+     "code",
+     "asset",
+     "tvl",
+     "trailing-7d vs base APY"
+    ],
+    "trailing7dApy": 0.057261553026608514
+   },
+   "flags": [
+    "history-90d"
+   ],
+   "list": "no-benchmark",
+   "rank": null,
+   "unrankedReason": "no same-stable borrow market",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "not-deployable",
+    "blockers": [
+     "asset is not USDC (DeploymentVaultFactory.sol:322, CuratorAllocator.sol:92)"
+    ],
+    "route": "not deployable yet (vaults hold USDC)"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "average",
+    "base": 0.05868827651330426,
+    "withRewards": 0.05868827651330426,
+    "spread": {
+     "base": 0.002853446973391488,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.060115,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/8fa2e60e-365a-41fc-8d50-fadde5041f94",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.060115,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/8fa2e60e-365a-41fc-8d50-fadde5041f94",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "onchain-7d",
+      "label": "On-chain 7-day share-price growth",
+      "basis": "base",
+      "value": 0.057261553026608514,
+      "asOf": 1796064599,
+      "url": "https://etherscan.io/address/0xdbdc1ef57537e34680b898e1febd3d68c7389bcb",
+      "status": "ok",
+      "averaged": true,
+      "note": "enters “with rewards” as this + the mean reward (0.00pp)"
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": "1:0x87b65c4aaffa76881f9e96f3e7ed945ddfc3cd7a",
+   "aliases": [
+    "llama:4c004503-9587-46f2-a362-d23a80f4b691"
+   ],
+   "label": "USDG · syrupUSDG",
+   "protocol": "maple",
+   "category": "Lending",
+   "kind": "erc4626",
+   "stable": "USDG",
+   "stables": [
+    "USDG"
+   ],
+   "exposure": "single",
+   "address": "0x87b65c4aaffa76881f9e96f3e7ed945ddfc3cd7a",
+   "tvlUsd": 283852428,
+   "count": 171,
+   "apy": 0.049039099999999995,
+   "apyBase": 0.049039099999999995,
+   "apyReward": 0,
+   "apyMean30d": 0.0486334,
+   "venueNet": {
+    "100k": {
+     "apy": 0.04940520074207763,
+     "apr": 0.04822352817784087,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.04924910349207326,
+     "apr": 0.04807476880381981,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": 0.047740720748920766,
+     "apr": 0.046636151423931765,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.04940520074207763,
+     "apr": 0.04822352817784087,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.04924910349207326,
+     "apr": 0.04807476880381981,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": 0.047740720748920766,
+     "apr": 0.046636151423931765,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    }
+   },
+   "bench": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": null,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.04940520074207763,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.04940520074207763,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": 0.04924910349207326,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.04924910349207326,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": 0.04774072074892076,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.04774072074892076,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.08342041959545894,
+    "median90": 0.0493562,
+    "spikeRatio": 0.9935752752440422,
+    "points": 91,
+    "ok": true
+   },
+   "verification": {
+    "ok": true,
+    "checks": [
+     "code",
+     "asset",
+     "tvl",
+     "trailing-7d vs base APY"
+    ],
+    "trailing7dApy": 0.04980611196725748
+   },
+   "flags": [
+    "history-90d"
+   ],
+   "list": "no-benchmark",
+   "rank": null,
+   "unrankedReason": "no same-stable borrow market",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "not-deployable",
+    "blockers": [
+     "asset is not USDC (DeploymentVaultFactory.sol:322, CuratorAllocator.sol:92)"
+    ],
+    "route": "not deployable yet (vaults hold USDC)"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "average",
+    "base": 0.04942260598362874,
+    "withRewards": 0.04942260598362874,
+    "spread": {
+     "base": 0.0007670119672574874,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.049039099999999995,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/4c004503-9587-46f2-a362-d23a80f4b691",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.049039099999999995,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/4c004503-9587-46f2-a362-d23a80f4b691",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "onchain-7d",
+      "label": "On-chain 7-day share-price growth",
+      "basis": "base",
+      "value": 0.04980611196725748,
+      "asOf": 1796064599,
+      "url": "https://etherscan.io/address/0x87b65c4aaffa76881f9e96f3e7ed945ddfc3cd7a",
+      "status": "ok",
+      "averaged": true,
+      "note": "enters “with rewards” as this + the mean reward (0.00pp)"
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": null,
+   "aliases": [
+    "llama:eda98ff9-24b1-53bc-8c9e-9d3ba547b73c"
+   ],
+   "label": "USDDW · Accountable vault",
+   "protocol": "drakewell-usddw",
+   "category": "Basis Trading",
+   "kind": "other",
+   "stable": "USDC",
+   "stables": [
+    "USDC"
+   ],
+   "exposure": "single",
+   "address": null,
+   "tvlUsd": 17642887,
+   "count": 47,
+   "apy": 0.1206641,
+   "apyBase": 0.1206641,
+   "apyReward": null,
+   "apyMean30d": 0.12132989999999999,
+   "venueNet": {
+    "100k": {
+     "apy": 0.11998402972733241,
+     "apr": 0.11331442603331558,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.11998402972733241,
+     "apr": 0.11331442603331558,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "carryA": {
+    "100k": {
+     "apy": 0.0809511297273324,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": {
+     "apy": 0.0809511297273324,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": 0.08229699999999998,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.11998402972733241,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.11998402972733241,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.04395959222586755,
+    "median90": 0.1215781,
+    "spikeRatio": 0.9924821986854541,
+    "points": 47,
+    "ok": true
+   },
+   "verification": null,
+   "flags": [
+    "basis-trading"
+   ],
+   "list": "unverified",
+   "rank": null,
+   "unrankedReason": "no address resolver for drakewell-usddw; add the pool to lib/carryScan/poolAddresses.json",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "unresolved",
+    "blockers": [
+     "address not resolved"
+    ],
+    "route": "address not resolved: the scan found no deposit contract for this pool, so its venue type is unknown"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "defillama",
+    "base": 0.1206641,
+    "withRewards": 0.1206641,
+    "spread": {
+     "base": null,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.1206641,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/eda98ff9-24b1-53bc-8c9e-9d3ba547b73c",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.1206641,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/eda98ff9-24b1-53bc-8c9e-9d3ba547b73c",
+      "averaged": true
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": null,
+   "aliases": [
+    "llama:be51b647-f8fd-5708-a179-cecbd6ece3a3"
+   ],
+   "label": "USDC · Global Carry Vault",
+   "protocol": "agua",
+   "category": "Onchain Capital Allocator",
+   "kind": "other",
+   "stable": "USDC",
+   "stables": [
+    "USDC"
+   ],
+   "exposure": "single",
+   "address": null,
+   "tvlUsd": 10665649,
+   "count": 110,
+   "apy": 0.0999945,
+   "apyBase": 0.0999945,
+   "apyReward": null,
+   "apyMean30d": 0.0999997,
+   "venueNet": {
+    "100k": {
+     "apy": 0.09906567072087341,
+     "apr": 0.0944604286142735,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.09906567072087341,
+     "apr": 0.0944604286142735,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "carryA": {
+    "100k": {
+     "apy": 0.06003277072087341,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": {
+     "apy": 0.06003277072087341,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": 0.060966799999999995,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.09906567072087341,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.09906567072087341,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.0024297428431383225,
+    "median90": 0.10000099999999999,
+    "spikeRatio": 0.9999350006499935,
+    "points": 91,
+    "ok": true
+   },
+   "verification": null,
+   "flags": [
+    "history-90d"
+   ],
+   "list": "unverified",
+   "rank": null,
+   "unrankedReason": "no address resolver for agua; add the pool to lib/carryScan/poolAddresses.json",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "unresolved",
+    "blockers": [
+     "address not resolved"
+    ],
+    "route": "address not resolved: the scan found no deposit contract for this pool, so its venue type is unknown"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "defillama",
+    "base": 0.0999945,
+    "withRewards": 0.0999945,
+    "spread": {
+     "base": null,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.0999945,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/be51b647-f8fd-5708-a179-cecbd6ece3a3",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.0999945,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/be51b647-f8fd-5708-a179-cecbd6ece3a3",
+      "averaged": true
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": null,
+   "aliases": [
+    "llama:f4200c7d-d3fd-5b88-9398-ba66eac63a03"
+   ],
+   "label": "USDC · Sentora USD",
+   "protocol": "sentora-curator",
+   "category": "Risk Curators",
+   "kind": "other",
+   "stable": "USDC",
+   "stables": [
+    "USDC"
+   ],
+   "exposure": "single",
+   "address": null,
+   "tvlUsd": 121191742,
+   "count": 117,
+   "apy": 0.0752316,
+   "apyBase": 0.0752316,
+   "apyReward": null,
+   "apyMean30d": 0.0753688,
+   "venueNet": {
+    "100k": {
+     "apy": 0.0751695746726698,
+     "apr": 0.07247839302092157,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.07461591518555485,
+     "apr": 0.07196330953750625,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.0751695746726698,
+     "apr": 0.07247839302092157,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.07461591518555485,
+     "apr": 0.07196330953750625,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "carryA": {
+    "100k": {
+     "apy": 0.036136674672669795,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": {
+     "apy": 0.03558301518555485,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "10m": null
+   },
+   "carryABase": {
+    "100k": {
+     "apy": 0.036136674672669795,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": {
+     "apy": 0.03558301518555485,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "10m": null
+   },
+   "carryA30d": 0.0363359,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.0751695746726698,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.0751695746726698,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": 0.07461591518555485,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.07461591518555485,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.41970080433975143,
+    "median90": 0.0752442,
+    "spikeRatio": 0.9998325452327222,
+    "points": 91,
+    "ok": true
+   },
+   "verification": null,
+   "flags": [
+    "history-90d"
+   ],
+   "list": "unverified",
+   "rank": null,
+   "unrankedReason": "no address resolver for sentora-curator; add the pool to lib/carryScan/poolAddresses.json",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "unresolved",
+    "blockers": [
+     "address not resolved"
+    ],
+    "route": "address not resolved: the scan found no deposit contract for this pool, so its venue type is unknown"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "defillama",
+    "base": 0.0752316,
+    "withRewards": 0.0752316,
+    "spread": {
+     "base": null,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.0752316,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/f4200c7d-d3fd-5b88-9398-ba66eac63a03",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.0752316,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/f4200c7d-d3fd-5b88-9398-ba66eac63a03",
+      "averaged": true
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": null,
+   "aliases": [
+    "llama:d5959f91-86ce-4177-b234-49e1f17d8f82"
+   ],
+   "label": "USDC",
+   "protocol": "yearn-finance",
+   "category": "Yield Aggregator",
+   "kind": "other",
+   "stable": "USDC",
+   "stables": [
+    "USDC"
+   ],
+   "exposure": "single",
+   "address": null,
+   "tvlUsd": 12607390,
+   "count": 262,
+   "apy": 0.0716155,
+   "apyBase": 0.0716155,
+   "apyReward": null,
+   "apyMean30d": 0.0668771,
+   "venueNet": {
+    "100k": {
+     "apy": 0.0710519263629274,
+     "apr": 0.06864127428929913,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.0710519263629274,
+     "apr": 0.06864127428929913,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "carryA": {
+    "100k": {
+     "apy": 0.032019026362927396,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": {
+     "apy": 0.032019026362927396,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": 0.027844199999999993,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.0710519263629274,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.0710519263629274,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.6527911978006993,
+    "median90": 0.06632869999999999,
+    "spikeRatio": 1.079706069921467,
+    "points": 91,
+    "ok": true
+   },
+   "verification": null,
+   "flags": [
+    "history-90d"
+   ],
+   "list": "unverified",
+   "rank": null,
+   "unrankedReason": "no address resolver for yearn-finance; add the pool to lib/carryScan/poolAddresses.json",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "unresolved",
+    "blockers": [
+     "address not resolved"
+    ],
+    "route": "address not resolved: the scan found no deposit contract for this pool, so its venue type is unknown"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "defillama",
+    "base": 0.0716155,
+    "withRewards": 0.0716155,
+    "spread": {
+     "base": null,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.0716155,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/d5959f91-86ce-4177-b234-49e1f17d8f82",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.0716155,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/d5959f91-86ce-4177-b234-49e1f17d8f82",
+      "averaged": true
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": null,
+   "aliases": [
+    "llama:41e759da-5cfd-45b9-bb50-316a72fcb3b5"
+   ],
+   "label": "SYNUSD+",
+   "protocol": "lagoon",
+   "category": "Onchain Capital Allocator",
+   "kind": "other",
+   "stable": "USDC",
+   "stables": [
+    "USDC"
+   ],
+   "exposure": "single",
+   "address": null,
+   "tvlUsd": 11814295,
+   "count": 396,
+   "apy": 0.0704954,
+   "apyBase": 0.0704954,
+   "apyReward": null,
+   "apyMean30d": 0.0708706,
+   "venueNet": {
+    "100k": {
+     "apy": 0.06990371245155504,
+     "apr": 0.06756865606158646,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.06990371245155504,
+     "apr": 0.06756865606158646,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "carryA": {
+    "100k": {
+     "apy": 0.030870812451555034,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": {
+     "apy": 0.030870812451555034,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": 0.031837700000000003,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.06990371245155504,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.06990371245155504,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.4276713951424776,
+    "median90": 0.0735259,
+    "spikeRatio": 0.9587832314871358,
+    "points": 91,
+    "ok": true
+   },
+   "verification": null,
+   "flags": [
+    "history-90d"
+   ],
+   "list": "unverified",
+   "rank": null,
+   "unrankedReason": "no address resolver for lagoon; add the pool to lib/carryScan/poolAddresses.json",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "unresolved",
+    "blockers": [
+     "address not resolved"
+    ],
+    "route": "address not resolved: the scan found no deposit contract for this pool, so its venue type is unknown"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "defillama",
+    "base": 0.0704954,
+    "withRewards": 0.0704954,
+    "spread": {
+     "base": null,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.0704954,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/41e759da-5cfd-45b9-bb50-316a72fcb3b5",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.0704954,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/41e759da-5cfd-45b9-bb50-316a72fcb3b5",
+      "averaged": true
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": null,
+   "aliases": [
+    "llama:8a28570f-2316-488a-94a7-67c87e76c1f1"
+   ],
+   "label": "MSUSD",
+   "protocol": "mainstreet",
+   "category": "Yield",
+   "kind": "other",
+   "stable": "USDC",
+   "stables": [
+    "USDC"
+   ],
+   "exposure": "single",
+   "address": null,
+   "tvlUsd": 41554017,
+   "count": 336,
+   "apy": 0.0650185,
+   "apyBase": 0.0650185,
+   "apyReward": 0,
+   "apyMean30d": 0.0652764,
+   "venueNet": {
+    "100k": {
+     "apy": 0.06486240821178184,
+     "apr": 0.06284559664776214,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.06349059489059518,
+     "apr": 0.06155651207471118,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.06486240821178184,
+     "apr": 0.06284559664776214,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.06349059489059518,
+     "apr": 0.06155651207471118,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "carryA": {
+    "100k": {
+     "apy": 0.025829508211781836,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": {
+     "apy": 0.024457694890595176,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "10m": null
+   },
+   "carryABase": {
+    "100k": {
+     "apy": 0.025829508211781836,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": {
+     "apy": 0.024457694890595176,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "10m": null
+   },
+   "carryA30d": 0.026243499999999996,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.06486240821178185,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.06486240821178185,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": 0.06349059489059518,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.06349059489059518,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.037998282322513205,
+    "median90": 0.0659079,
+    "spikeRatio": 0.9865054113391566,
+    "points": 91,
+    "ok": true
+   },
+   "verification": null,
+   "flags": [
+    "history-90d"
+   ],
+   "list": "unverified",
+   "rank": null,
+   "unrankedReason": "no address resolver for mainstreet; add the pool to lib/carryScan/poolAddresses.json",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "unresolved",
+    "blockers": [
+     "address not resolved"
+    ],
+    "route": "address not resolved: the scan found no deposit contract for this pool, so its venue type is unknown"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "defillama",
+    "base": 0.0650185,
+    "withRewards": 0.0650185,
+    "spread": {
+     "base": null,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.0650185,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/8a28570f-2316-488a-94a7-67c87e76c1f1",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.0650185,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/8a28570f-2316-488a-94a7-67c87e76c1f1",
+      "averaged": true
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": null,
+   "aliases": [
+    "llama:bf0f95c9-bc46-467d-9762-1d80ff50cd74"
+   ],
+   "label": "SDOLA",
+   "protocol": "inverse-finance-firm",
+   "category": "CDP",
+   "kind": "other",
+   "stable": "DOLA",
+   "stables": [
+    "DOLA"
+   ],
+   "exposure": "single",
+   "address": null,
+   "tvlUsd": 17454223,
+   "count": 681,
+   "apy": 0.063152,
+   "apyBase": 0.063152,
+   "apyReward": null,
+   "apyMean30d": 0.0604849,
+   "venueNet": {
+    "100k": {
+     "apy": 0.06279224611057976,
+     "apr": 0.06089963915859716,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.06279224611057976,
+     "apr": 0.06089963915859716,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": null,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.06279224611057976,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.06279224611057976,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.49775802149254605,
+    "median90": 0.0601787,
+    "spikeRatio": 1.0494078469624635,
+    "points": 91,
+    "ok": true
+   },
+   "verification": null,
+   "flags": [
+    "history-90d"
+   ],
+   "list": "unverified",
+   "rank": null,
+   "unrankedReason": "no address resolver for inverse-finance-firm; add the pool to lib/carryScan/poolAddresses.json",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "not-deployable",
+    "blockers": [
+     "asset is not USDC (DeploymentVaultFactory.sol:322, CuratorAllocator.sol:92)"
+    ],
+    "route": "not deployable yet (vaults hold USDC)"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "defillama",
+    "base": 0.063152,
+    "withRewards": 0.063152,
+    "spread": {
+     "base": null,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.063152,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/bf0f95c9-bc46-467d-9762-1d80ff50cd74",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.063152,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/bf0f95c9-bc46-467d-9762-1d80ff50cd74",
+      "averaged": true
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": null,
+   "aliases": [
+    "llama:bf6ca887-e357-49ec-8031-0d1a6141c455"
+   ],
+   "label": "STCUSD",
+   "protocol": "cap",
+   "category": "Lending",
+   "kind": "other",
+   "stable": "cUSD",
+   "stables": [
+    "cUSD"
+   ],
+   "exposure": "single",
+   "address": null,
+   "tvlUsd": 53216734,
+   "count": 466,
+   "apy": 0.0591662,
+   "apyBase": null,
+   "apyReward": null,
+   "apyMean30d": 0.0604924,
+   "venueNet": {
+    "100k": {
+     "apy": 0.05905522883661254,
+     "apr": 0.05737721713534012,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.05807490962459672,
+     "apr": 0.05645113397751315,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.05905522883661254,
+     "apr": 0.05737721713534012,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.05807490962459672,
+     "apr": 0.05645113397751315,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": null,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.05905522883661254,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.05905522883661254,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": 0.05807490962459672,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.05807490962459672,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.7735308307427858,
+    "median90": 0.0610459,
+    "spikeRatio": 0.9692084153071705,
+    "points": 91,
+    "ok": true
+   },
+   "verification": null,
+   "flags": [
+    "history-90d"
+   ],
+   "list": "unverified",
+   "rank": null,
+   "unrankedReason": "no address resolver for cap; add the pool to lib/carryScan/poolAddresses.json",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "not-deployable",
+    "blockers": [
+     "asset is not USDC (DeploymentVaultFactory.sol:322, CuratorAllocator.sol:92)"
+    ],
+    "route": "not deployable yet (vaults hold USDC)"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "defillama",
+    "base": 0.0591662,
+    "withRewards": 0.0591662,
+    "spread": {
+     "base": null,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.0591662,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/bf6ca887-e357-49ec-8031-0d1a6141c455",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.0591662,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/bf6ca887-e357-49ec-8031-0d1a6141c455",
+      "averaged": true
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": null,
+   "aliases": [
+    "llama:7c12f175-37bc-41db-967a-1d7f1f4a23c4"
+   ],
+   "label": "LIQUIDUSD",
+   "protocol": "ether.fi-liquid",
+   "category": "Onchain Capital Allocator",
+   "kind": "other",
+   "stable": "USDC",
+   "stables": [
+    "USDC"
+   ],
+   "exposure": "single",
+   "address": null,
+   "tvlUsd": 19927036,
+   "count": 305,
+   "apy": 0.0512136,
+   "apyBase": 0.0512136,
+   "apyReward": null,
+   "apyMean30d": 0.0502938,
+   "venueNet": {
+    "100k": {
+     "apy": 0.05095787768542484,
+     "apr": 0.04970201277141396,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.05095787768542484,
+     "apr": 0.04970201277141396,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "carryA": {
+    "100k": {
+     "apy": 0.011924977685424838,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": {
+     "apy": 0.011924977685424838,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": 0.011260899999999997,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.05095787768542484,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.05095787768542484,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.8770476109274494,
+    "median90": 0.0528407,
+    "spikeRatio": 0.9692074480466762,
+    "points": 91,
+    "ok": true
+   },
+   "verification": null,
+   "flags": [
+    "history-90d"
+   ],
+   "list": "unverified",
+   "rank": null,
+   "unrankedReason": "no address resolver for ether.fi-liquid; add the pool to lib/carryScan/poolAddresses.json",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "unresolved",
+    "blockers": [
+     "address not resolved"
+    ],
+    "route": "address not resolved: the scan found no deposit contract for this pool, so its venue type is unknown"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "defillama",
+    "base": 0.0512136,
+    "withRewards": 0.0512136,
+    "spread": {
+     "base": null,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.0512136,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/7c12f175-37bc-41db-967a-1d7f1f4a23c4",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.0512136,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/7c12f175-37bc-41db-967a-1d7f1f4a23c4",
+      "averaged": true
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": null,
+   "aliases": [
+    "llama:7d89af7a-24c9-4292-aa38-7c71b05fbd6d"
+   ],
+   "label": "USDC",
+   "protocol": "yearn-finance",
+   "category": "Yield Aggregator",
+   "kind": "other",
+   "stable": "USDC",
+   "stables": [
+    "USDC"
+   ],
+   "exposure": "single",
+   "address": null,
+   "tvlUsd": 18171051,
+   "count": 987,
+   "apy": 0.0477913,
+   "apyBase": 0.0477913,
+   "apyReward": null,
+   "apyMean30d": 0.043653500000000005,
+   "venueNet": {
+    "100k": {
+     "apy": 0.04752973157681515,
+     "apr": 0.04643475577824358,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.04752973157681515,
+     "apr": 0.04643475577824358,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Morpho CBBTC/USDC 86%",
+     "stable": "USDC",
+     "apy": 0.0390329,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "carryA": {
+    "100k": {
+     "apy": 0.008496831576815148,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": {
+     "apy": 0.008496831576815148,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": 0.0046206000000000025,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.04752973157681515,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.04752973157681515,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.41666971845791384,
+    "median90": 0.0371033,
+    "spikeRatio": 1.288060630725569,
+    "points": 91,
+    "ok": true
+   },
+   "verification": null,
+   "flags": [
+    "history-90d"
+   ],
+   "list": "unverified",
+   "rank": null,
+   "unrankedReason": "no address resolver for yearn-finance; add the pool to lib/carryScan/poolAddresses.json",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "unresolved",
+    "blockers": [
+     "address not resolved"
+    ],
+    "route": "address not resolved: the scan found no deposit contract for this pool, so its venue type is unknown"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "defillama",
+    "base": 0.0477913,
+    "withRewards": 0.0477913,
+    "spread": {
+     "base": null,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.0477913,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/7d89af7a-24c9-4292-aa38-7c71b05fbd6d",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.0477913,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/7d89af7a-24c9-4292-aa38-7c71b05fbd6d",
+      "averaged": true
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": null,
+   "aliases": [
+    "llama:01924724-1926-5902-9dea-91823db12413"
+   ],
+   "label": "CRVUSD · Curve Lend – sDOLA collateral",
+   "protocol": "convex-finance",
+   "category": "Yield",
+   "kind": "other",
+   "stable": "crvUSD",
+   "stables": [
+    "crvUSD"
+   ],
+   "exposure": "single",
+   "address": null,
+   "tvlUsd": 11112944,
+   "count": 123,
+   "apy": 0.0444847,
+   "apyBase": 0.0381175,
+   "apyReward": 0.0063671,
+   "apyMean30d": 0.0489592,
+   "venueNet": {
+    "100k": {
+     "apy": 0.04408797368084599,
+     "apr": 0.04314375188809074,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.03777755805433435,
+     "apr": 0.03708146317956397,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": null,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.03777755805433435,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.04408797368084599,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.6728123946433736,
+    "median90": 0.056007100000000004,
+    "spikeRatio": 0.7942689409021356,
+    "points": 91,
+    "ok": true
+   },
+   "verification": null,
+   "flags": [
+    "history-90d"
+   ],
+   "list": "unverified",
+   "rank": null,
+   "unrankedReason": "no address resolver for convex-finance; add the pool to lib/carryScan/poolAddresses.json",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "not-deployable",
+    "blockers": [
+     "asset is not USDC (DeploymentVaultFactory.sol:322, CuratorAllocator.sol:92)"
+    ],
+    "route": "not deployable yet (vaults hold USDC)"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "defillama",
+    "base": 0.0381175,
+    "withRewards": 0.0444847,
+    "spread": {
+     "base": null,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.0381175,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/01924724-1926-5902-9dea-91823db12413",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.0444847,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/01924724-1926-5902-9dea-91823db12413",
+      "averaged": true
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": null,
+   "aliases": [
+    "llama:04fd30b3-c871-527b-bb8e-a50f7ab5c174"
+   ],
+   "label": "CRVUSD · Curve Lend – sfrxUSD collateral",
+   "protocol": "convex-finance",
+   "category": "Yield",
+   "kind": "other",
+   "stable": "crvUSD",
+   "stables": [
+    "crvUSD"
+   ],
+   "exposure": "single",
+   "address": null,
+   "tvlUsd": 10995269,
+   "count": 123,
+   "apy": 0.0444644,
+   "apyBase": 0.0349443,
+   "apyReward": 0.0095201,
+   "apyMean30d": 0.0497058,
+   "venueNet": {
+    "100k": {
+     "apy": 0.0440636490132506,
+     "apr": 0.04312045408985412,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.03462935225064845,
+     "apr": 0.0340432488117948,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": null,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.03462935225064845,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.0440636490132506,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.787797519494677,
+    "median90": 0.0565167,
+    "spikeRatio": 0.786747987762909,
+    "points": 91,
+    "ok": true
+   },
+   "verification": null,
+   "flags": [
+    "history-90d"
+   ],
+   "list": "unverified",
+   "rank": null,
+   "unrankedReason": "no address resolver for convex-finance; add the pool to lib/carryScan/poolAddresses.json",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "not-deployable",
+    "blockers": [
+     "asset is not USDC (DeploymentVaultFactory.sol:322, CuratorAllocator.sol:92)"
+    ],
+    "route": "not deployable yet (vaults hold USDC)"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "defillama",
+    "base": 0.0349443,
+    "withRewards": 0.0444644,
+    "spread": {
+     "base": null,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.0349443,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/04fd30b3-c871-527b-bb8e-a50f7ab5c174",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.0444644,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/04fd30b3-c871-527b-bb8e-a50f7ab5c174",
+      "averaged": true
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": null,
+   "aliases": [
+    "llama:a5d67f7e-5b51-4a9d-969d-caf051a7f5a4"
+   ],
+   "label": "USDT",
+   "protocol": "spark-savings",
+   "category": "Yield",
+   "kind": "other",
+   "stable": "USDT",
+   "stables": [
+    "USDT"
+   ],
+   "exposure": "single",
+   "address": null,
+   "tvlUsd": 265210840,
+   "count": 331,
+   "apy": 0.0425,
+   "apyBase": 0.0425,
+   "apyReward": null,
+   "apyMean30d": 0.04141619999999999,
+   "venueNet": {
+    "100k": {
+     "apy": 0.04248398105407228,
+     "apr": 0.04160630867738857,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.04234035210587218,
+     "apr": 0.04146852349698477,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": 0.04095572943275055,
+     "apr": 0.04013926176671992,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.04248398105407228,
+     "apr": 0.04160630867738857,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.04234035210587218,
+     "apr": 0.04146852349698477,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": 0.04095572943275055,
+     "apr": 0.04013926176671992,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    }
+   },
+   "bench": {
+    "100k": {
+     "venue": "Morpho WEETH/USDT 77%",
+     "stable": "USDT",
+     "apy": 0.03411,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "1m": {
+     "venue": "Morpho WEETH/USDT 77%",
+     "stable": "USDT",
+     "apy": 0.03411,
+     "labelClass": "reported",
+     "source": "defillama"
+    },
+    "10m": {
+     "venue": "Morpho WEETH/USDT 77%",
+     "stable": "USDT",
+     "apy": 0.03411,
+     "labelClass": "reported",
+     "source": "defillama"
+    }
+   },
+   "carryA": {
+    "100k": {
+     "apy": 0.008373981054072277,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": {
+     "apy": 0.008230352105872175,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "10m": {
+     "apy": 0.0068457294327505455,
+     "bound": "exact",
+     "labelClass": "reported"
+    }
+   },
+   "carryABase": {
+    "100k": {
+     "apy": 0.008373981054072277,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "1m": {
+     "apy": 0.008230352105872175,
+     "bound": "exact",
+     "labelClass": "reported"
+    },
+    "10m": {
+     "apy": 0.0068457294327505455,
+     "bound": "exact",
+     "labelClass": "reported"
+    }
+   },
+   "carryA30d": 0.007306199999999992,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.04248398105407228,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.04248398105407228,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": 0.04234035210587218,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.04234035210587218,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": 0.04095572943275055,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.04095572943275055,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.3180649590858531,
+    "median90": 0.0375,
+    "spikeRatio": 1.1333333333333333,
+    "points": 91,
+    "ok": true
+   },
+   "verification": null,
+   "flags": [
+    "history-90d"
+   ],
+   "list": "unverified",
+   "rank": null,
+   "unrankedReason": "no address resolver for spark-savings; add the pool to lib/carryScan/poolAddresses.json",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "not-deployable",
+    "blockers": [
+     "asset is not USDC (DeploymentVaultFactory.sol:322, CuratorAllocator.sol:92)"
+    ],
+    "route": "not deployable yet (vaults hold USDC)"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "defillama",
+    "base": 0.0425,
+    "withRewards": 0.0425,
+    "spread": {
+     "base": null,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.0425,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/a5d67f7e-5b51-4a9d-969d-caf051a7f5a4",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.0425,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/a5d67f7e-5b51-4a9d-969d-caf051a7f5a4",
+      "averaged": true
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": null,
+   "aliases": [
+    "llama:6f5662dc-e05d-5304-a35b-d34cb8c9a4b7"
+   ],
+   "label": "CRVUSD · sDOLA collateral",
+   "protocol": "curve-llamalend",
+   "category": "Lending",
+   "kind": "other",
+   "stable": "crvUSD",
+   "stables": [
+    "crvUSD"
+   ],
+   "exposure": "single",
+   "address": null,
+   "tvlUsd": 11078519,
+   "count": 131,
+   "apy": 0.0402442,
+   "apyBase": 0.038116,
+   "apyReward": 0.0021282000000000002,
+   "apyMean30d": 0.0431793,
+   "venueNet": {
+    "100k": {
+     "apy": 0.03988418629872168,
+     "apr": 0.03910934762421873,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.03777502459887575,
+     "apr": 0.03707902194489733,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": null,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.03777502459887575,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.03988418629872168,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.45126993281549516,
+    "median90": 0.0446896,
+    "spikeRatio": 0.900527192008879,
+    "points": 91,
+    "ok": true
+   },
+   "verification": null,
+   "flags": [
+    "history-90d"
+   ],
+   "list": "unverified",
+   "rank": null,
+   "unrankedReason": "no address resolver for curve-llamalend; add the pool to lib/carryScan/poolAddresses.json",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "not-deployable",
+    "blockers": [
+     "asset is not USDC (DeploymentVaultFactory.sol:322, CuratorAllocator.sol:92)"
+    ],
+    "route": "not deployable yet (vaults hold USDC)"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "defillama",
+    "base": 0.038116,
+    "withRewards": 0.0402442,
+    "spread": {
+     "base": null,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.038116,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/6f5662dc-e05d-5304-a35b-d34cb8c9a4b7",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.0402442,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/6f5662dc-e05d-5304-a35b-d34cb8c9a4b7",
+      "averaged": true
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": null,
+   "aliases": [
+    "llama:27af094e-e18f-5eb2-bfbf-1cf24be73057"
+   ],
+   "label": "CRVUSD · sfrxUSD collateral",
+   "protocol": "curve-llamalend",
+   "category": "Lending",
+   "kind": "other",
+   "stable": "crvUSD",
+   "stables": [
+    "crvUSD"
+   ],
+   "exposure": "single",
+   "address": null,
+   "tvlUsd": 11267372,
+   "count": 131,
+   "apy": 0.0390793,
+   "apyBase": 0.034943,
+   "apyReward": 0.0041363,
+   "apyMean30d": 0.0433881,
+   "venueNet": {
+    "100k": {
+     "apy": 0.03873551517444841,
+     "apr": 0.03800412261323046,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.034635602652574406,
+     "apr": 0.034049289992660665,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": null,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.034635602652574406,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.03873551517444841,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.6734650640200819,
+    "median90": 0.0454339,
+    "spikeRatio": 0.860135273441197,
+    "points": 91,
+    "ok": true
+   },
+   "verification": null,
+   "flags": [
+    "history-90d"
+   ],
+   "list": "unverified",
+   "rank": null,
+   "unrankedReason": "no address resolver for curve-llamalend; add the pool to lib/carryScan/poolAddresses.json",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "not-deployable",
+    "blockers": [
+     "asset is not USDC (DeploymentVaultFactory.sol:322, CuratorAllocator.sol:92)"
+    ],
+    "route": "not deployable yet (vaults hold USDC)"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "defillama",
+    "base": 0.034943,
+    "withRewards": 0.0390793,
+    "spread": {
+     "base": null,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.034943,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/27af094e-e18f-5eb2-bfbf-1cf24be73057",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.0390793,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/27af094e-e18f-5eb2-bfbf-1cf24be73057",
+      "averaged": true
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": null,
+   "aliases": [
+    "llama:0f67a08c-3f24-4a4b-963e-541f5a5c0364"
+   ],
+   "label": "SUSDF · ERC-4626: USDf → sUSDf",
+   "protocol": "falcon-finance",
+   "category": "Basis Trading",
+   "kind": "other",
+   "stable": "USDf",
+   "stables": [
+    "USDf"
+   ],
+   "exposure": "single",
+   "address": null,
+   "tvlUsd": 38318740,
+   "count": 411,
+   "apy": 0.0306258,
+   "apyBase": 0.0306258,
+   "apyReward": null,
+   "apyMean30d": 0.0357834,
+   "venueNet": {
+    "100k": {
+     "apy": 0.0305460842154636,
+     "apr": 0.030088840596358767,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.02984688897691025,
+     "apr": 0.029410139713090373,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.0305460842154636,
+     "apr": 0.030088840596358767,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.02984688897691025,
+     "apr": 0.029410139713090373,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": null,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.0305460842154636,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.0305460842154636,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": 0.02984688897691025,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.02984688897691025,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.6375881839174491,
+    "median90": 0.0404898,
+    "spikeRatio": 0.7563830890742853,
+    "points": 91,
+    "ok": true
+   },
+   "verification": null,
+   "flags": [
+    "basis-trading",
+    "history-90d"
+   ],
+   "list": "unverified",
+   "rank": null,
+   "unrankedReason": "no address resolver for falcon-finance; add the pool to lib/carryScan/poolAddresses.json",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "not-deployable",
+    "blockers": [
+     "asset is not USDC (DeploymentVaultFactory.sol:322, CuratorAllocator.sol:92)"
+    ],
+    "route": "not deployable yet (vaults hold USDC)"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "defillama",
+    "base": 0.0306258,
+    "withRewards": 0.0306258,
+    "spread": {
+     "base": null,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.0306258,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/0f67a08c-3f24-4a4b-963e-541f5a5c0364",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.0306258,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/0f67a08c-3f24-4a4b-963e-541f5a5c0364",
+      "averaged": true
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": null,
+   "aliases": [
+    "llama:a1b05c10-6d01-4b64-9247-4e86ca82a291"
+   ],
+   "label": "SREUSD · Savings reUSD",
+   "protocol": "resupply",
+   "category": "Lending",
+   "kind": "other",
+   "stable": "reUSD",
+   "stables": [
+    "reUSD"
+   ],
+   "exposure": "single",
+   "address": null,
+   "tvlUsd": 23930069,
+   "count": 451,
+   "apy": 0.012663,
+   "apyBase": 0.012663,
+   "apyReward": null,
+   "apyMean30d": 0.013916999999999999,
+   "venueNet": {
+    "100k": {
+     "apy": 0.01261030352209975,
+     "apr": 0.012531455815057607,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.01215505916758594,
+     "apr": 0.012081779649538594,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.01261030352209975,
+     "apr": 0.012531455815057607,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": 0.01215505916758594,
+     "apr": 0.012081779649538594,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": null,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.012610303522099749,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.012610303522099749,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": 0.01215505916758594,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.01215505916758594,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.1464299126790932,
+    "median90": 0.0142702,
+    "spikeRatio": 0.8873736878249779,
+    "points": 91,
+    "ok": true
+   },
+   "verification": null,
+   "flags": [
+    "history-90d"
+   ],
+   "list": "unverified",
+   "rank": null,
+   "unrankedReason": "no address resolver for resupply; add the pool to lib/carryScan/poolAddresses.json",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "not-deployable",
+    "blockers": [
+     "asset is not USDC (DeploymentVaultFactory.sol:322, CuratorAllocator.sol:92)"
+    ],
+    "route": "not deployable yet (vaults hold USDC)"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "defillama",
+    "base": 0.012663,
+    "withRewards": 0.012663,
+    "spread": {
+     "base": null,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.012663,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/a1b05c10-6d01-4b64-9247-4e86ca82a291",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.012663,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/a1b05c10-6d01-4b64-9247-4e86ca82a291",
+      "averaged": true
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": null,
+   "aliases": [
+    "llama:4d48ed69-2a14-4609-91c0-bc129a6dc586"
+   ],
+   "label": "USD0 · EVK Vault eUSD0-4",
+   "protocol": "euler-v2",
+   "category": "Lending",
+   "kind": "other",
+   "stable": "USD0",
+   "stables": [
+    "USD0"
+   ],
+   "exposure": "single",
+   "address": null,
+   "tvlUsd": 12551812,
+   "count": 615,
+   "apy": 0.0040327,
+   "apyBase": 0.0040327,
+   "apyReward": null,
+   "apyMean30d": 0.0041367,
+   "venueNet": {
+    "100k": {
+     "apy": 0.004000825514353201,
+     "apr": 0.003992843494650821,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.004000825514353201,
+     "apr": 0.003992843494650821,
+     "labelClass": "projected",
+     "note": "DeFiLlama APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": null,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.004000825514353201,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.004000825514353201,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.07268304338895452,
+    "median90": 0.0055879,
+    "spikeRatio": 0.7216843536928005,
+    "points": 91,
+    "ok": true
+   },
+   "verification": null,
+   "flags": [
+    "history-90d"
+   ],
+   "list": "unverified",
+   "rank": null,
+   "unrankedReason": "no address resolver for euler-v2; add the pool to lib/carryScan/poolAddresses.json",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "not-deployable",
+    "blockers": [
+     "asset is not USDC (DeploymentVaultFactory.sol:322, CuratorAllocator.sol:92)"
+    ],
+    "route": "not deployable yet (vaults hold USDC)"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "defillama",
+    "base": 0.0040327,
+    "withRewards": 0.0040327,
+    "spread": {
+     "base": null,
+     "withRewards": null
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.0040327,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/4d48ed69-2a14-4609-91c0-bc129a6dc586",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.0040327,
+      "status": "ok",
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/4d48ed69-2a14-4609-91c0-bc129a6dc586",
+      "averaged": true
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  },
+  {
+   "key": null,
+   "aliases": [
+    "llama:ca553126-d5b2-48fb-903b-e4585c18eed5"
+   ],
+   "label": "GTMSUSDC",
+   "protocol": "morpho-blue",
+   "category": "Lending",
+   "kind": "metamorpho",
+   "stable": "msUSD",
+   "stables": [
+    "msUSD"
+   ],
+   "exposure": "single",
+   "address": "0x6859b34a9379122d25a9fa46f0882d434fee36c3",
+   "tvlUsd": 17152858,
+   "count": 363,
+   "apy": 0.000017899999999999998,
+   "apyBase": 0.000017899999999999998,
+   "apyReward": 0,
+   "apyMean30d": 0.0001141,
+   "venueNet": {
+    "100k": {
+     "apy": 0.000017234809953925193,
+     "apr": 0.000017234661436294565,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "venueNetBase": {
+    "100k": {
+     "apy": 0.000017234817792359867,
+     "apr": 0.000017234669274594148,
+     "labelClass": "projected",
+     "note": "averaged APY × TVL/(TVL+size)"
+    },
+    "1m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    },
+    "10m": {
+     "apy": null,
+     "apr": null,
+     "labelClass": "projected",
+     "note": "size > 5% of TVL"
+    }
+   },
+   "bench": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryABase": {
+    "100k": null,
+    "1m": null,
+    "10m": null
+   },
+   "carryA30d": null,
+   "carryB": {
+    "100k": {
+     "base": {
+      "apy": 0.000017234817792359867,
+      "bound": "upper",
+      "labelClass": "projected"
+     },
+     "withRewards": {
+      "apy": 0.000017234809953925193,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "1m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    },
+    "10m": {
+     "base": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "size > 5% of TVL"
+     },
+     "withRewards": {
+      "apy": null,
+      "bound": "upper",
+      "labelClass": "projected",
+      "note": "if vaults claim rewards (not yet)"
+     }
+    }
+   },
+   "stability": {
+    "sigma90Pp": 0.11472695851549522,
+    "median90": 0.0017992,
+    "spikeRatio": 0.009948866162738995,
+    "points": 91,
+    "ok": true
+   },
+   "verification": {
+    "ok": false,
+    "checks": [
+     "code",
+     "asset"
+    ],
+    "failed": "totalAssets $20,955,154 is not within ±15% of DeFiLlama's $17,152,858",
+    "trailing7dApy": null
+   },
+   "flags": [
+    "history-90d"
+   ],
+   "list": "unverified",
+   "rank": null,
+   "unrankedReason": "totalAssets $20,955,154 is not within ±15% of DeFiLlama's $17,152,858",
+   "status": null,
+   "weeksInRow": 0,
+   "persistent": null,
+   "readiness": {
+    "tier": "not-deployable",
+    "blockers": [
+     "asset is not USDC (DeploymentVaultFactory.sol:322, CuratorAllocator.sol:92)"
+    ],
+    "route": "not deployable yet (vaults hold USDC)"
+   },
+   "segue": {
+    "kind": "none"
+   },
+   "breakdown": null,
+   "venueApy": {
+    "method": "average",
+    "base": 0.000017335295612396387,
+    "withRewards": 0.00001733528772826417,
+    "spread": {
+     "base": 0.0000011294087752072214,
+     "withRewards": 0.0000011294245434716588
+    },
+    "sources": [
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apyBase",
+      "basis": "base",
+      "value": 0.000017899999999999998,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/ca553126-d5b2-48fb-903b-e4585c18eed5",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "defillama",
+      "label": "DeFiLlama apy",
+      "basis": "with-rewards",
+      "value": 0.000017899999999999998,
+      "asOf": 1796065645,
+      "url": "https://defillama.com/yields/pool/ca553126-d5b2-48fb-903b-e4585c18eed5",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "morpho-api",
+      "label": "Morpho API net APY, no rewards",
+      "basis": "base",
+      "value": 0.000016770591224792777,
+      "asOf": 1796065645,
+      "url": "https://app.morpho.org/ethereum/vault/0x6859B34a9379122d25A9FA46f0882d434fee36c3",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "morpho-api",
+      "label": "Morpho API net APY",
+      "basis": "with-rewards",
+      "value": 0.00001677057545652834,
+      "asOf": 1796065645,
+      "url": "https://app.morpho.org/ethereum/vault/0x6859B34a9379122d25A9FA46f0882d434fee36c3",
+      "status": "ok",
+      "averaged": true
+     },
+     {
+      "source": "onchain-7d",
+      "label": "On-chain 7-day share-price growth",
+      "basis": "base",
+      "value": null,
+      "status": "failed",
+      "asOf": 1796064599,
+      "url": "https://etherscan.io/address/0x6859b34a9379122d25a9fa46f0882d434fee36c3",
+      "note": "not read: verification failed (totalAssets $20,955,154 is not within ±15% of DeFiLlama's $17,152,858)",
+      "averaged": false
+     }
+    ]
+   },
+   "alsoBehindRoutes": []
+  }
+ ],
+ "dropped": [],
+ "nowOnApp": [],
+ "sources": [
+  {
+   "name": "defillama /pools",
+   "ok": true,
+   "rows": 16174
+  },
+  {
+   "name": "defillama /lendBorrow",
+   "ok": true,
+   "rows": 2514
+  },
+  {
+   "name": "defillama /protocols",
+   "ok": true,
+   "rows": 9135
+  },
+  {
+   "name": "morpho graphql",
+   "ok": true,
+   "rows": 540
+  },
+  {
+   "name": "merkl",
+   "ok": true,
+   "rows": 66
+  }
+ ],
+ "notes": [
+  "Ethereum stables only · not exhaustive · hover, focus or tap a venue APY to see every source behind it.",
+  "DeFiLlama’s borrow-rate history (chartLendBorrow) is a paid endpoint, so the 30-day check is the pool’s 30-day mean APY minus this week’s benchmark.",
+  "(b) Membrane carry has no borrow term: debt deployed in a canonical venue is paid for with a curator-set share of that venue’s yield, not a borrow rate. With no curator share given it is an upper bound.",
+  "Positive carry means the spread measured at this scan, never a promise.",
+  "/carry route \"USDC → Morpho Vault V2\" is a class of 33 vaults: none is hidden; a scout row on one of them says “also behind /carry route USDC → Morpho Vault V2”.",
+  "/carry route \"PYUSD → Morpho Vault V2\" is a class of 3 vaults: none is hidden; a scout row on one of them says “also behind /carry route PYUSD → Morpho Vault V2”.",
+  "/carry route \"USDC → Compound\" resolves to no specific contract (no Compound destination in the seed: Compound v3 (Comet) is not an ERC-4626 vault, so the A+B vault seed has none. It counts as nothing)."
+ ],
+ "venueApyRule": "Vault APYs (MetaMorpho, Morpho Vault V2, other ERC-4626) are an average of their sources, like for like: base = mean of DeFiLlama apyBase, Morpho’s net APY without rewards and the on-chain 7-day share-price growth; with rewards = that base mean + the mean reward of the sources that report one (DeFiLlama apy − apyBase, Morpho netApy − its no-rewards figure). A missing source is left out, never counted as 0. At a size the average is × TVL/(TVL+size). Lending reserves are priced on-chain; every other row is DeFiLlama’s."
+}

@@ -1,7 +1,8 @@
 {
- "lastAttempt": 1796065645,
- "week": "2026-W49",
- "ok": true,
- "reason": null,
+ "lastAttempt": 1797298463,
+ "week": "2026-W51",
+ "ok": false,
+ "held": true,
+ "reason": "gate 4 (churn): ranked count 8 → 3 (63% > 50%)",
  "lastGoodWeek": "2026-W49"
 }

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "measured_at": "2026-12-17T13:03:37.522Z",
+ "measured_at": "2026-12-18T12:44:35.628Z",
  "params": {
   "line": 0.73,
   "window": 0.04,
@@ -14,7 +14,7 @@
   "antithetic": true
  },
  "realized_vol": {
-  "vol": 0.5904541596246076,
+  "vol": 0.5860340673106087,
   "source": "coingecko:90d-daily",
   "points": 91
  },
